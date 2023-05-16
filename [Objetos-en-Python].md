@@ -5,3 +5,18 @@
 * Ahora, un objeto es una concreción o instancia de una clase.
 
 * Usaremos el ejemplo anterior:
+```
+class Computadora:
+
+    marca: "ASUS"
+    memoriaRam: 16
+    almacenamientoGb: 518
+
+    def computadora(self):     # usamos el def como una palabra reservada 
+                               # que indica a Python que una nueva función
+                               # esta siendo definida y el self se usa como
+                               # un argumento que es una referencia a la 
+                               # instancia clase  
+
+
+```
