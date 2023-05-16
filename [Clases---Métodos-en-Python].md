@@ -1,4 +1,3 @@
-**Clases**
 
 * Python es un lenguaje [orientado a objetos], de modo que tiene soporte de primer nivel para la creación de clases. No obstante, no es condición necesaria hacer uso de ellas para poder crear un programa.
 
