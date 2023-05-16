@@ -1,1 +1,15 @@
-Welcome to the consulta01-1bim-AnthonyJ7 wiki!
+Universidad Técnica Particular de Loja
+
+Facultad: Ingenierías y Arquitecturas
+
+Tema: Clases y objetos en Python
+
+Docente:
+
+Ing. Elizalde Solano Rene Ronaldo
+
+Autor:
+
+•	Jhordy Anthony Agila Saraguro
+
+
