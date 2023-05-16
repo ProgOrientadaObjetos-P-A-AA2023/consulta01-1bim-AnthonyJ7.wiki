@@ -8,8 +8,5 @@
 
 * Luego de crear la clase debemos agregarle n numero de atributos:
 
-`class Computadora: 
-marca: ASUS    #Atributo 1
-ram: 16        #Atributo 2
-almacenamientoGb: 518      #Atributo 3`
+
 
