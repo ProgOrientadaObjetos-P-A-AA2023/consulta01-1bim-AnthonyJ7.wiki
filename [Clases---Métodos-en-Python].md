@@ -8,5 +8,8 @@
 
 * Luego de crear la clase debemos agregarle n numero de atributos:
 
+ class Jugador:
 
+     nombre = "Lionel Messi"   # Atributo 1
+     edad = 35                 # Atributo 2
 
