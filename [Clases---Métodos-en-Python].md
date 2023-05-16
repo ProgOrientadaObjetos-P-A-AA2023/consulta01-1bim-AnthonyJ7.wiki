@@ -12,6 +12,7 @@ class Computadora:
 
 ```
 class Computadora:
+
     marca: "ASUS"
     memoriaRam: 16
     almacenamientoGb: 518
@@ -21,13 +22,14 @@ class Computadora:
 
 ```
 class Computadora:
+
     marca: "ASUS"
     memoriaRam: 16
     almacenamientoGb: 518
 
     def computadora(self):     # usamos el def como una palabra reservada 
                                # que indica a Python que una nueva función
-                               # siendo definida   
+                               # esta siendo definida   
 
 ```
 
