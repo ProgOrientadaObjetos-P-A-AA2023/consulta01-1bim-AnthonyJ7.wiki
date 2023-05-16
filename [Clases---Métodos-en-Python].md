@@ -1,3 +1,4 @@
+**Clases**
 
 * Python es un lenguaje [orientado a objetos], de modo que tiene soporte de primer nivel para la creación de clases. No obstante, no es condición necesaria hacer uso de ellas para poder crear un programa.
 
@@ -16,6 +17,7 @@ class Computadora:
     memoriaRam: 16
     almacenamientoGb: 518
 ```
+**Métodos**
 
 * Sabemos que las clases pueden contener funciones, a las que llamamos métodos. Para ello vamos a usar lo siguiente:
 
