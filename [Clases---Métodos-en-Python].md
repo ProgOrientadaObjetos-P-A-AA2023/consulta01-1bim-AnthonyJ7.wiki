@@ -29,11 +29,13 @@ class Computadora:
 
     def computadora(self):     # usamos el def como una palabra reservada 
                                # que indica a Python que una nueva función
-                               # esta siendo definida   
+                               # esta siendo definida y el self se usa como
+                               # un argumento que es una referencia a la 
+                               # instancia clase  
 
 ```
 
-Citas Bibliograficas:
+Citas Bibliográficas:
 
 https://tutorial.recursospython.com/clases/
 
